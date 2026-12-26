@@ -16,8 +16,8 @@ describe('Compra de Producto E2E', () => {
     botonLogin.click();
     cy.url().should('include', '/login');
 
-    cy.get('input[name="email"]').type('npiacentini@frba.utn.edu.ar');
-    cy.get('input[name="password"]').type('Hola.1234');
+    cy.get('input[name="email"]').type('comprador@example.com');
+    cy.get('input[name="password"]').type('Ejemplo.1234');
     cy.get('button[type="submit"]').click();
 
     cy.url().should('not.include', '/login');
