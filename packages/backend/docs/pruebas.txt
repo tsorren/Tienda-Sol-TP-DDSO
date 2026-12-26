@@ -1,17 +1,17 @@
 // Post usuario
 {
-  "nombre": "Nicolás Piacentini",
-  "email": "npiacentini@frba.utn.edu.ar",
-  "password": "Hola.1234",
+  "nombre": "Comprador de Ejemplo",
+  "email": "comprador@example.com",
+  "password": "Ejemplo.1234",
   "telefono": "0987654321",
   "tipo": "COMPRADOR"
 }
 
 // Post usuario
 {
-  "nombre": "Tadeo Sorrentino",
-  "email": "tsorrentino@frba.utn.edu.ar",
-  "password": "HolaComoTeVa-0000",
+  "nombre": "Vendedor de Ejemplo",
+  "email": "vendedor@example.com",
+  "password": "Ejemplo.5678",
   "telefono": "1234567890",
   "tipo": "VENDEDOR"
 }
